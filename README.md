@@ -1,6 +1,6 @@
-<!-- BANNER: waving header. Change color=0:HEX1,100:HEX2 for the gradient, text= for the words. -->
+<!-- BANNER (red neon): this is an SVG file inside the repo, assets/neon-banner.svg. Edit the text or colors in that file. -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:60a5fa&height=200&section=header&text=Rayven%20Blazo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Learning%20Java&descAlignY=58&descSize=18" alt="Rayven Blazo banner" />
+  <img src="assets/neon-banner.svg" alt="Rayven Blazo - Web Developer, Learning Java" width="100%" />
 </p>
 
 ## About Me
@@ -25,20 +25,12 @@ Just a beginner diving into the tech world to write code and make cool stuff! I'
 
 - [webzovvo.vercel.app](https://webzovvo.vercel.app) - in progress since April 2026
 
-## GitHub Stats
-
-<!-- STATS: generated live from your public GitHub data. username= must match your account. -->
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rell-git&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rell-git&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
 ## Connect With Me
 
-- GitHub: [https://github.com/Rell-git](https://github.com/Rell-git)
-- Facebook: [https://www.facebook.com/profile.php?id=61595472693100](https://www.facebook.com/profile.php?id=61595472693100)
+- GitHub: [Rell-git](https://github.com/Rell-git)
+- Facebook: [Rayven Blazo](https://www.facebook.com/profile.php?id=61595472693100)
 
-<!-- FOOTER: same banner tool, section=footer puts the wave at the bottom. -->
+<!-- FOOTER (red neon): assets/neon-footer.svg -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:60a5fa,100:2563eb&height=100&section=footer" alt="" />
+  <img src="assets/neon-footer.svg" alt="" width="100%" />
 </p>
