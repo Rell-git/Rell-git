@@ -1,81 +1,36 @@
-# Rayven Blazo | Portfolio
+<!-- BANNER: waving header. Change color=0:HEX1,100:HEX2 for the gradient, text= for the words. -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:60a5fa&height=200&section=header&text=Rayven%20Blazo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Learning%20Java&descAlignY=58&descSize=18" alt="Rayven Blazo banner" />
+</p>
 
-Personal portfolio website of Rayven Blazo, a beginner web developer currently learning Java. Built with plain HTML, CSS, and JavaScript. No build step, no dependencies.
+## About Me
 
-[Live site](https://rell-git.github.io) | [GitHub](https://github.com/Rell-git)
-
-## About
-
-I am just getting started in tech, writing code and making cool stuff. I am currently learning Java, and I have foundational knowledge in HTML, CSS, and JavaScript. This site is where I will collect my projects as I build them.
-
-## Skills
-
-- HTML
-- CSS
-- JavaScript
-- Java (currently learning)
-
-## Features
-
-- Responsive layout (mobile, tablet, desktop)
-- Automatic light and dark theme based on system settings
-- Mobile navigation menu
-- Scroll reveal animations (respects reduced-motion settings)
-- Sections for About, Skills, Projects, and Contact
+Just a beginner diving into the tech world to write code and make cool stuff! I'm currently learning Java, and I have some foundational knowledge in HTML, CSS, and JavaScript.
 
 ## Tech Stack
 
-- HTML5
-- CSS3 (custom properties, grid, flexbox)
-- Vanilla JavaScript
+<!-- BADGES: made with shields.io. Format: badge/LABEL-HEXCOLOR?style=for-the-badge&logo=LOGONAME -->
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
 
-## Project Structure
+## Environment & Tools
 
-```
-.
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-├── assets/
-├── .gitignore
-├── .gitattributes
-├── .editorconfig
-├── LICENSE
-└── README.md
-```
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-EndeavourOS-7F3FBF?style=for-the-badge&logo=archlinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Run Locally
+## Ongoing Projects
 
-```bash
-git clone https://github.com/Rell-git/Rell-git.github.io.git
-cd Rell-git.github.io
-```
+- [webzovvo.vercel.app](https://webzovvo.vercel.app) - in progress since April 2026
 
-Then either open `index.html` in your browser, or serve it locally:
+## Connect With Me
 
-```bash
-python -m http.server 8000
-```
+- GitHub: [Rell-git](https://github.com/Rell-git)
+- Facebook: [Rayven Blazo](https://www.facebook.com/profile.php?id=61595472693100)
 
-and visit `http://localhost:8000`.
-
-## Roadmap
-
-- [x] Base portfolio layout
-- [ ] Add real projects to the Projects section
-- [ ] Add live demo and source links for each project
-- [ ] Add screenshots to `assets/`
-- [ ] Add a Java project once I have one to show
-
-## Deploy with GitHub Pages
-
-1. Name the repository `Rell-git.github.io` to get a site at `https://rell-git.github.io`.
-2. Push the code to the `main` branch.
-3. In the repository, go to Settings, then Pages, and set the source to "Deploy from a branch" with `main` and `/ (root)`.
-4. Wait a minute or two for the site to go live.
-
-## License
-
-Distributed under the MIT License. See [LICENSE](LICENSE) for details.
+<!-- FOOTER: same banner tool, section=footer puts the wave at the bottom. -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:60a5fa,100:2563eb&height=100&section=footer" alt="" />
+</p>
