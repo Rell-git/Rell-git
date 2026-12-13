@@ -1,6 +1,6 @@
 <!-- BANNER: waving header. Change color=0:HEX1,100:HEX2 for the gradient, text= for the words. -->
 <p align="center">
-  <img src="https://vercel.app" alt="Rayven Blazo banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1744,100:7f0000&height=200&section=header&text=Rayven%20Blazo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Learning%20Java&descAlignY=58&descSize=18" alt="Rayven Blazo banner" />
 </p>
 
 ## About Me
@@ -32,6 +32,5 @@ Just a beginner diving into the tech world to write code and make cool stuff! I'
 
 <!-- FOOTER: same banner tool, section=footer puts the wave at the bottom. -->
 <p align="center">
-  <img src="https://vercel.app" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f0000,100:ff1744&height=100&section=footer" alt="" />
 </p>
-
